@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Muhammad%20Hassan%20Khan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Graphic%20Designer%20%7C%20Video%20Editor&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Muhammad%20Hassan%20Khan&fontSize=42&fontColor=ffffff&animation=scaleIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Graphic%20Designer%20%7C%20Video%20Editor&descAlignY=58&descSize=18" width="100%" />
 
 # Hi, I'm Muhammad Hassan Khan <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="32" />
 
 <a href="https://mohammadhassankhan.website">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Web+Developer+%7C+Graphic+Designer+%7C+Video+Editor;Next.js+%E2%80%A2+React+%E2%80%A2+Tailwind+CSS+%E2%80%A2+Shopify;AI+Agents+%26+Chatbots+That+Grow+Your+Business;Based+in+Karachi%2C+Pakistan+%E2%80%94+Creating+Since+2023" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Web+Developer+%7C+Designer+%7C+Video+Editor;Next.js+%E2%80%A2+React+%E2%80%A2+Tailwind+%E2%80%A2+Shopify;AI+Agents+%26+Chatbots;Karachi%2C+Pakistan+%E2%80%94+Since+2023" alt="Typing SVG" />
 </a>
 
 <p>
@@ -73,12 +73,12 @@ I'm a **Web Developer, Graphic Designer & Video Editor** based in **Karachi, Pak
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ytpk03192425-collab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Muhammad Hassan Khan's GitHub Stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ytpk03192425-collab&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=ytpk03192425-collab&show_icons=true&animation=scaleIn&hide_border=true&count_private=true" alt="Muhammad Hassan Khan's GitHub Stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ytpk03192425-collab&layout=compact&animation=scaleIn&hide_border=true" alt="Top Languages" height="170" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com/?user=ytpk03192425-collab&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=ytpk03192425-collab&animation=scaleIn&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
