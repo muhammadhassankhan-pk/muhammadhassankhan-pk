@@ -12,7 +12,7 @@
   <a href="https://mohammadhassankhan.website"><img src="https://img.shields.io/badge/🌐_Portfolio-mohammadhassankhan.website-0F2027?style=for-the-badge" alt="Portfolio" /></a>
   <a href="mailto:ytpk03192425@gmail.com"><img src="https://img.shields.io/badge/📧_Email-ytpk03192425@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/📍_Karachi-Pakistan-2C5364?style=for-the-badge" alt="Karachi, Pakistan" />
-  <img src="https://komarev.com/ghpvc/?username=ytpk03192425-collab&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=muhammadhassankhan-pk&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="Profile views" />
 </p>
 
 </div>
@@ -73,12 +73,12 @@ I'm a **Web Developer, Graphic Designer & Video Editor** based in **Karachi, Pak
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ytpk03192425-collab&show_icons=true&reversal=false&hide_border=true&count_private=true" alt="Muhammad Hassan Khan's GitHub Stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ytpk03192425-collab&layout=compact&reversal=false&hide_border=true" alt="Top Languages" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=muhammadhassankhan-pk&show_icons=true&reversal=false&hide_border=true&count_private=true" alt="Muhammad Hassan Khan's GitHub Stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhassankhan-pk&layout=compact&reversal=false&hide_border=true" alt="Top Languages" height="170" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com/?user=ytpk03192425-collab&reversal=false&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=muhammadhassankhan-pk&reversal=false&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
