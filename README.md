@@ -5,7 +5,7 @@
 # Hi, I'm Muhammad Hassan Khan <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="32" />
 
 <a href="https://mohammadhassankhan.website">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Web+Developer+%7C+Graphic+Designer+%7C+Video+Editor;Next.js+%E2%80%A2+React+%E2%80%A2+Tailwind+CSS+%E2%80%A2+Shopify;AI+Agents+%26+Chatbots+That+Grow+Your+Business;Based+in+Karachi%2C+Pakistan+%E2%80%94+Creating+Since+2023" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Web+Developer+%7C+Graphic+Designer+%7C+Video+Editor;Next.js+%E2%80%A2+React+%E2%80%A2+Tailwind+CSS+%E2%80%A2+Shopify;AI+Agents+%26+Chatbots+That+Grow+Your+Business;Based+in+Karachi%2C+Pakistan+%E2%80%94+Creating+Since+2023" alt="Typing SVG" />
 </a>
 
 <p>
