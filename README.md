@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Muhammad%20Hassan%20Khan&fontSize=42&fontColor=ffffff&animation=scaleIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Graphic%20Designer%20%7C%20Video%20Editor&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Muhammad%20Hassan%20Khan&fontSize=42&fontColor=ffffff&reversal=false&fontAlignY=38&desc=Web%20Developer%20%7C%20Graphic%20Designer%20%7C%20Video%20Editor&descAlignY=58&descSize=18" width="100%" />
 
 # Hi, I'm Muhammad Hassan Khan <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="32" />
 
@@ -73,12 +73,12 @@ I'm a **Web Developer, Graphic Designer & Video Editor** based in **Karachi, Pak
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ytpk03192425-collab&show_icons=true&animation=scaleIn&hide_border=true&count_private=true" alt="Muhammad Hassan Khan's GitHub Stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ytpk03192425-collab&layout=compact&animation=scaleIn&hide_border=true" alt="Top Languages" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=ytpk03192425-collab&show_icons=true&reversal=false&hide_border=true&count_private=true" alt="Muhammad Hassan Khan's GitHub Stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ytpk03192425-collab&layout=compact&reversal=false&hide_border=true" alt="Top Languages" height="170" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com/?user=ytpk03192425-collab&animation=scaleIn&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=ytpk03192425-collab&reversal=false&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
