@@ -90,7 +90,7 @@ I'm a **Web Developer, Graphic Designer & Video Editor** based in **Karachi, Pak
 
 <a href="https://www.linkedin.com/in/muhammad-hassan-khan-167206375/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.fiverr.com/hassan_khan0319"><img src="https://img.shields.io/badge/Fiverr-Hire_Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
-<a href="https://www.upwork.com/"><img src="https://img.shields.io/badge/Upwork-Hire_Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+<a href="https://www.upwork.com/freelancers/~01e2f8343f516e4919"><img src="https://img.shields.io/badge/Upwork-Hire_Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
 <a href="https://mohammadhassankhan.website"><img src="https://img.shields.io/badge/Website-mohammadhassankhan.website-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="mailto:ytpk03192425@gmail.com"><img src="https://img.shields.io/badge/Gmail-ytpk03192425@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
