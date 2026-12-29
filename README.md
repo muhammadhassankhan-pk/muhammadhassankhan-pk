@@ -1,105 +1,31 @@
-<div align="center">
+# Muhammad Hassan Khan — Full-Stack Web Developer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Muhammad%20Hassan%20Khan&fontSize=42&fontColor=ffffff&reversal=false&fontAlignY=38&desc=Web%20Developer%20%7C%20Graphic%20Designer%20%7C%20Video%20Editor&descAlignY=58&descSize=18" width="100%" />
+**Full-Stack Web Developer | Next.js, React, MERN Stack, Shopify & AI Chatbots | Graphic Designer, Video Editor & Digital Marketer**
 
-# Hi, I'm Muhammad Hassan Khan <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="32" />
+I am Muhammad Hassan Khan, a full-stack web developer based in Karachi, Pakistan, available for freelance and remote work worldwide. I build modern, fast, responsive and SEO-friendly websites, web applications, e-commerce stores and AI-powered tools.
 
-<a href="https://mohammadhassankhan.website">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Web+Developer+%7C+Designer+%7C+Video+Editor;Next.js+%E2%80%A2+React+%E2%80%A2+Tailwind+%E2%80%A2+Shopify;AI+Agents+%26+Chatbots;Karachi%2C+Pakistan+%E2%80%94+Since+2023" alt="Typing SVG" />
-</a>
+## Services
 
-<p>
-  <a href="https://mohammadhassankhan.website"><img src="https://img.shields.io/badge/🌐_Portfolio-mohammadhassankhan.website-0F2027?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="mailto:ytpk03192425@gmail.com"><img src="https://img.shields.io/badge/📧_Email-ytpk03192425@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/📍_Karachi-Pakistan-2C5364?style=for-the-badge" alt="Karachi, Pakistan" />
-  <img src="https://komarev.com/ghpvc/?username=muhammadhassankhan-pk&label=Profile%20views&color=38BDF8&style=for-the-badge" alt="Profile views" />
-</p>
+- Website development: business websites, portfolio websites, landing pages, dashboards and custom web apps
+- Front-end development with Next.js, React, TypeScript and Tailwind CSS
+- Back-end development with Node.js, Express.js and MongoDB (MERN Stack)
+- Shopify e-commerce store setup and customization
+- AI agents and AI chatbots for business websites
+- Graphic design: logos, social media posts, thumbnails and banners
+- Video editing for YouTube, Reels, TikTok and ads
+- Digital marketing, social media marketing, SEO and ads analysis
 
-</div>
+## Tech Stack & Skills
 
----
+Next.js · React · JavaScript · TypeScript · Node.js · Express.js · MongoDB · MERN Stack · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Shopify · AI Chatbots · SEO · Web Design · Responsive Design · Graphic Design · Video Editing · Digital Marketing
 
-## 🚀 About Me
+## Connect With Me
 
-I'm a **Web Developer, Graphic Designer & Video Editor** based in **Karachi, Pakistan**, creating digital experiences since **2023**. I help brands and businesses grow with fast, modern websites, eye-catching design, engaging video content, and smart AI-powered solutions.
+- Portfolio: https://mohammadhassankhan.website
+- LinkedIn: https://www.linkedin.com/in/muhammad-hassan-khan-dev/
+- Fiverr: https://www.fiverr.com/hassan_khan0319
+- Upwork: https://www.upwork.com/freelancers/~01e2f8343f516e4919
+- Freelancer: https://www.freelancer.com/u/hassankhanpk0319
+- Email: muhammadhassankhan0319@gmail.com
 
-- 💻 I build modern, responsive websites with **Next.js, React & Tailwind CSS**
-- 🛍️ I create and customize high-converting **Shopify** stores
-- 🤖 I develop **AI Agents & Chatbots** for automation and customer support
-- 🎬 I edit scroll-stopping **videos** for social media and brands
-- 🎨 I design **graphics, logos & social media creatives** that stand out
-- 📈 I support growth with **Digital Marketing**
-- 📫 Reach me at **ytpk03192425@gmail.com** or via [mohammadhassankhan.website](https://mohammadhassankhan.website)
-
----
-
-## 🛠️ What I Do
-
-<div align="center">
-
-| 🌐 Web Development | 🛍️ Shopify | 🤖 AI Solutions |
-|:---:|:---:|:---:|
-| Next.js & React websites, landing pages, web apps | Store setup, theme customization, product pages | AI agents, chatbots & workflow automation |
-
-| 🎬 Video Editing | 🎨 Graphic Design | 📈 Digital Marketing |
-|:---:|:---:|:---:|
-| Reels, ads, promos & YouTube videos | Logos, branding, posters & social media posts | Content, ads & growth strategies |
-
-</div>
-
----
-
-## 🧰 Skills & Tools
-
-<div align="center">
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,figma,firebase,nodejs&perline=10" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Bootstrap, Figma, Firebase, Node.js" />
-</a>
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/Shopify-96BF48?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
-<img src="https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents" />
-<img src="https://img.shields.io/badge/Video_Editing-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Editing" />
-<img src="https://img.shields.io/badge/Graphic_Design-FF61F6?style=for-the-badge&logo=figma&logoColor=white" alt="Graphic Design" />
-<img src="https://img.shields.io/badge/Digital_Marketing-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Digital Marketing" />
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=muhammadhassankhan-pk&show_icons=true&reversal=false&hide_border=true&count_private=true" alt="Muhammad Hassan Khan's GitHub Stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhassankhan-pk&layout=compact&reversal=false&hide_border=true" alt="Top Languages" height="170" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com/?user=muhammadhassankhan-pk&reversal=false&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/muhammad-hassan-khan-167206375/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.fiverr.com/hassan_khan0319"><img src="https://img.shields.io/badge/Fiverr-Hire_Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
-<a href="https://www.upwork.com/freelancers/~01e2f8343f516e4919"><img src="https://img.shields.io/badge/Upwork-Hire_Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
-<a href="https://mohammadhassankhan.website"><img src="https://img.shields.io/badge/Website-mohammadhassankhan.website-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="mailto:ytpk03192425@gmail.com"><img src="https://img.shields.io/badge/Gmail-ytpk03192425@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-
-<br /><br />
-
-### 💡 *"I turn ideas into modern websites, powerful brands, and engaging content."*
-
-**Let's build something amazing together! 🚀**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" width="100%" />
-
-</div>
+Open to freelance projects, remote roles and collaboration in web development, Shopify development, AI chatbots, graphic design, video editing and digital marketing.
